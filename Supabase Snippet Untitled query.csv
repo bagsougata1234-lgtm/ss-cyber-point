@@ -1,0 +1,2 @@
+rls_enabled,policyname,cmd,roles
+true,Public can submit bookings,INSERT,"{anon,authenticated}"
